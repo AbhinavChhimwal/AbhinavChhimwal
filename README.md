@@ -126,16 +126,6 @@ Turns audio into time-synced subtitle files.
 
 ---
 
-## 🏆 Achievements
-
-| | Achievement |
-|---|---|
-| 🥇 | Global Rank **357** in CodeChef Starters 219 |
-| 🥈 | Global Rank **519** in CodeChef Starters 221 |
-| 🎓 | JEE Advanced **AIR 11599** |
-| 📘 | JEE Mains **AIR 8208** |
-| 🌟 | Qualified NTSE Stage 1 |
-
 ## 🤝 Positions of Responsibility
 
 - 💻 **Member**, Zenith, the Programming Club of MANIT *(May 2026 - Present)*
